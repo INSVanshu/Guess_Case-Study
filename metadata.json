@@ -1,0 +1,6 @@
+{
+  "name": "GUESS: Inside the Algorithm",
+  "description": "Interactive algorithm visualizer comparing Backtracking and Branch and Bound on Simon Tatham's Guess (Mastermind) puzzle using real Python execution traces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
